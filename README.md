@@ -2,6 +2,21 @@
 
 29 reusable Claude Code skills for disciplined AI-assisted software engineering, including a five-lens security audit. The framework is derived from generalized practical engineering lessons; it contains no private project reports or client implementation details.
 
+## Documentation
+
+Start with the quick-reference guide or copy a ready-made prompt:
+
+- [command cheatsheet](docs/COMMAND-CHEATSHEET.md)
+- [skill reference](docs/SKILL-REFERENCE.md)
+- [prompt examples](docs/PROMPT-EXAMPLES.md)
+- [getting started](docs/GETTING-STARTED.md)
+- [development workflows](docs/DEVELOPMENT-WORKFLOWS.md)
+- [wordpress guide](docs/WORDPRESS-GUIDE.md)
+- [security audit guide](docs/SECURITY-AUDIT-GUIDE.md)
+- [parallel agents guide](docs/PARALLEL-AGENTS-GUIDE.md)
+- [troubleshooting](docs/TROUBLESHOOTING.md)
+- [faq](docs/FAQ.md)
+
 ## Install
 
 On Windows PowerShell, if your global skills directory does not exist:
