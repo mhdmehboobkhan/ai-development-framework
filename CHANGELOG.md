@@ -1,5 +1,9 @@
 # Changelog
 
+## Documentation update
+
+- Add ten self-service guides, all 29 skill references and 87 basic/recommended/advanced prompt examples. No skill behavior changes.
+
 ## 1.2.0
 
 - Add three WordPress skills for visual design, editable architecture and complete MVP orchestration. Support direct, prototype, redesign, approved-design and continuation modes.
