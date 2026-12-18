@@ -1,6 +1,6 @@
 # AI Development Framework
 
-25 reusable Claude Code skills for disciplined AI-assisted software engineering, including a five-lens security audit. The framework is derived from generalized practical engineering lessons; it contains no private project reports or client implementation details.
+26 reusable Claude Code skills for disciplined AI-assisted software engineering, including a five-lens security audit. The framework is derived from generalized practical engineering lessons; it contains no private project reports or client implementation details.
 
 ## Install
 
@@ -41,6 +41,8 @@ Update a direct clone with git pull from the skills directory. Review upstream c
 - [/wordpress-development](wordpress-development/SKILL.md) — Maintain WordPress Elementor and related CMS systems safely
 - [/webflow-development](webflow-development/SKILL.md) — Maintain Webflow sites and integrations safely
 - [/security-audit](security-audit/SKILL.md) — Five-lens security review.
+
+- [/deploy-iis-ftp](deploy-iis-ftp/SKILL.md) — Approved IIS deployments using WinSCP.
 
 ## Usage
 
