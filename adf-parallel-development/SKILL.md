@@ -1,0 +1,15 @@
+---
+name: adf-parallel-development
+description: Coordinate multiple development agents safely.
+disable-model-invocation: true
+---
+# adf-parallel-development
+
+## Boundaries
+Follow the user's explicit scope and trusted project rules. Discussion is not implementation permission. Preserve existing work. Never disclose secrets or client-specific material. Do not commit, push, deploy, perform destructive operations or access non-local systems without applicable authorization. Report only checks actually performed.
+
+## Workflow
+Prefer two or three agents only when work is separable. Assign disjoint file ownership and a coordinator; freeze machine-readable contracts. Use isolated worktrees, stack names, ports and databases with permission. Serialize shared test resources; freeze source for gates. Never kill another agent's processes. Inspect unfinished work before integration; verify combined diff and tests.
+
+## Output
+Return ownership map, dependencies, integration sequence and verification evidence.
