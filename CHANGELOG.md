@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Add three WordPress skills for visual design, editable architecture and complete MVP orchestration. Support direct, prototype, redesign, approved-design and continuation modes.
+
 ## 1.1.0
 
 - Rename all 26 skills with the adf- prefix (breaking command-name change); update references and deployment helper path. No workflow changes.

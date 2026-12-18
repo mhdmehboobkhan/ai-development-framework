@@ -1,4 +1,6 @@
-26 reusable Claude Code skills for disciplined AI-assisted software engineering, including a five-lens security audit. The framework is derived from generalized practical engineering lessons; it contains no private project reports or client implementation details.
+# AI Development Framework
+
+29 reusable Claude Code skills for disciplined AI-assisted software engineering, including a five-lens security audit. The framework is derived from generalized practical engineering lessons; it contains no private project reports or client implementation details.
 
 ## Install
 
@@ -41,6 +43,14 @@ Update a direct clone with git pull from the skills directory. Review upstream c
 - [/adf-security-audit](adf-security-audit/SKILL.md) — Five-lens security review.
 
 - [/adf-deploy-iis-ftp](adf-deploy-iis-ftp/SKILL.md) — Approved IIS deployments using WinSCP.
+
+- [/adf-wordpress-ui-design](adf-wordpress-ui-design/SKILL.md) — Bespoke visual design and review.
+- [/adf-wordpress-architecture](adf-wordpress-architecture/SKILL.md) — Editable content models and theme architecture.
+- [/adf-wordpress-mvp-build](adf-wordpress-mvp-build/SKILL.md) — Master workflow for direct, prototype, redesign, design and continue modes.
+
+## WordPress quick start
+
+Use `/adf-wordpress-mvp-build direct` with a business brief, or `prototype`, `redesign`, `design` or `continue` as appropriate. Figma is optional. The master reads specialist instructions explicitly. Private repository access requires authenticated Git.
 
 ## Upgrade from v1.0
 

@@ -1,0 +1,6 @@
+# Visual system
+Choose a brand-specific direction: professional conversion-led, quiet editorial/luxury, or expressive illustration-led are examples, not presets to impose. Limit font families and weights to justified roles; use licensed assets and font-display swap. Establish global palette, contrast, type roles, fluid clamp scales, line heights, spacing, gutters, container, radius, borders, shadow and motion. Use consistent tokens across pages, with validated administrator overrides where approved.
+
+Reference starting ranges from prior briefs, not universal rules: content max roughly 1200–1360px (define whether gutters included), mobile gutters 16–20px, body 16–19px, desktop hero 44–78px, section headings 26–54px, spacious desktop bands 120–160px and compact bands as needed. Tune to content, viewport and brand; do not inflate every heading. Reading columns roughly 65–75 characters where suitable. Use real padding and rhythm, not empty fixed-height boxes.
+
+Keep visual identity coherent: a few deliberate accents, meaningful imagery, distinct page compositions, purposeful texture or motion only when brand warrants. Avoid default AI gradients, repetitive card grids, gratuitous pills, excessive shadows, generic stock art, fake trust signals and arbitrary per-page typography. Do not ban a visual device when approved design uses it well.
