@@ -13,3 +13,6 @@ Read current status and actual git/work state. Reconcile stale or superseded dec
 
 ## Output
 Return a compact handover, ideally one page, without secrets or unrelated project details.
+
+## QA depth
+Maintain concise current checkpoint and linked coverage matrix/history. Record artifact and dirty state, environment, roles/fixtures, evidence levels, partial/blocked/not-run cases, residual data and next action. Reconcile superseded entries. Keep task-specific plans/specifications/reports together in approved task directory; archive accepted packages together.

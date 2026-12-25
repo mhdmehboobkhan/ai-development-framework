@@ -13,3 +13,6 @@ Identify exact source revision/artifact, target environment and approval policy.
 
 ## Output
 Return go/no-go, blockers, manual steps, rollback and post-release checks.
+
+## QA depth
+Read coverage matrix and independent verdict for exact artifact. Separate page review, browser transactions, API tests, simulated integrations, real external verification and owner acceptance. Require disposition of applicable security, data, concurrency, accessibility, performance, migration and rollback risks. Blocked/skipped is not passed.

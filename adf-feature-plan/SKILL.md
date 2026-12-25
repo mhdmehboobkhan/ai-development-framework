@@ -13,3 +13,6 @@ Restate intent and acceptance criteria; identify existing patterns, affected con
 
 ## Output
 Return a scoped plan, file ownership, test matrix and approval checkpoints.
+
+## QA depth
+Derive acceptance and negative cases using ../adf-qa-testing/references/scenario-catalog.md. Map actors, transitions, permission/entitlement/config changes, concurrency, persistence and side effects. Define expected outcomes before coding.

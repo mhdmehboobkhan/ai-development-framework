@@ -13,3 +13,6 @@ Reproduce at reported input, role, viewport and environment. Check data, config,
 
 ## Output
 Return cause, fix, regression evidence and limitations.
+
+## QA depth
+Reproduce through actual UI where available; inspect persistence and side effects. Test sibling consumers, denied cases, retry and concurrency where relevant. Add regression that fails before fix when feasible.

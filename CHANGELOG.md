@@ -17,3 +17,6 @@
 - Initial 26 skills, five security lenses, global instruction template and reusable review templates.
 - Explicit invocation by default; risk-tiered workflow and evidence-based verification.
 - Add IIS/WinSCP deployment skill with manifest validation and separate online recovery step.
+
+## QA framework upgrade
+Added risk-based scenario discovery, browser transactions, multi-account testing, resumable coverage, explicit remediation authorization and evidence taxonomy. Strengthened related skills while preserving explicit invocation and safety boundaries.

@@ -13,3 +13,6 @@ Use a separate reviewer/session when available; provide requirements, code and a
 
 ## Output
 Return acceptance verdict, defect tracker and blocked/unverified scenarios.
+
+## QA depth
+Read ../adf-qa-testing/SKILL.md and relevant references explicitly. Derive expected outcomes independently; use real separate browser identities, negative direct requests, reload/read-back, revoke/restore with old drafts and fresh recovery. Keep source read-only; separately authorized remediation is not independent review. Arrange fresh review for high-risk fixes.

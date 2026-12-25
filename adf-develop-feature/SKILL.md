@@ -13,3 +13,6 @@ Classify risk; confirm scope and high-risk plan. Search by behavior for reusable
 
 ## Output
 Return changed files, reused patterns, evidence and unverified items.
+
+## QA depth
+Derive applicable cases from ../adf-qa-testing/references/scenario-catalog.md. Enforce tenant, role, resource, entitlement and lifecycle rules on summaries, exports, jobs and notifications. Protect stale edits, concurrent changes and retries with appropriate revisions, transactions and idempotency. Preserve newer edits during async saves. Verify allowed and denied paths, persistence and affected consumers.

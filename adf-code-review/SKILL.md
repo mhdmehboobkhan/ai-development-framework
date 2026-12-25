@@ -13,3 +13,6 @@ Inspect actual diff and relevant callers, requirements and tests. Prioritize def
 
 ## Output
 Return severity-ranked findings with file/line, impact, evidence and suggested fix; state coverage limits.
+
+## QA depth
+Trace summaries, jobs, notification links and exports. Inspect stale drafts after revoke/restore, lost edits, concurrent writes, retries and entitlement changes. Check assertions verify persisted values and denied side effects, not just status codes. Distinguish suspected and reproduced defects.

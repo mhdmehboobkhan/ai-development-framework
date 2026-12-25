@@ -13,3 +13,6 @@ Inspect installed version and project commands. Reuse domain services, validator
 
 ## Output
 Return implementation or review evidence and framework-specific caveats.
+
+## QA depth
+Test policy/service authorization on summaries, jobs and exports; transactional revision checks, after-commit events, queue retries and denied side effects.

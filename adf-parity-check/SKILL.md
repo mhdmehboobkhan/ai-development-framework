@@ -13,3 +13,6 @@ Identify authoritative business rule and enumerate admin, portal, mobile, API, r
 
 ## Output
 Return consumer matrix, confirmed mismatches and proposed fixes; read-only by default.
+
+## QA depth
+Compare actual authorized interactions and persisted outcomes across equivalent consumers, including role/plan gates, recovery and lifecycle. Shared components alone do not establish parity.

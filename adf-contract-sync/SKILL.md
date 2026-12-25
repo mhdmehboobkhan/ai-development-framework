@@ -13,3 +13,6 @@ Locate authoritative schema and actual implementation. Enumerate request/respons
 
 ## Output
 Return contract diff, affected consumers and check results.
+
+## QA depth
+Verify consumers send revision/idempotency fields where required and handle conflict, denial, validation and retry. Check old-client compatibility without weakening authorization.

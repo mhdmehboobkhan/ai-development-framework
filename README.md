@@ -171,3 +171,6 @@ Simple: inspect, change, targeted verification. Medium: reuse search, plan, impl
 ## License and contributions
 
 See CONTRIBUTING.md and SECURITY.md. Only contribute material you have the right to share.
+
+## Risk-based QA and browser execution
+Use `/adf-qa-testing full` for broad acceptance, `browser` for actual UI transactions, `permissions`, `concurrency`, `configuration`, `regression`, `quick`, or `continue` to resume. Default selects risk-appropriate coverage. Explicitly authorize test-and-fix if desired; otherwise report defects. The skill derives applicable scenarios, maintains a persistent coverage matrix, uses available authorized browser tooling and separates rendered pages, transactions, API tests and external verification. Browser tooling must be configured separately. See [QA skill](adf-qa-testing/SKILL.md).

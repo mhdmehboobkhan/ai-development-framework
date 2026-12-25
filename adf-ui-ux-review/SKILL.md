@@ -13,3 +13,6 @@ Inspect design tokens, component index, nearest screen and all consumers of shar
 
 ## Output
 Return prioritized findings, viewport evidence and deviations requiring approval.
+
+## QA depth
+Inventory routes and shared consumers. Use authorized browser screenshots and real interactions at representative widths/themes; check navigation, clickable affordances, focus, validation, async saves, dialogs, long content, zoom and recovery. Reduce redundant copy without removing necessary disclosures or changing approved design. Distinguish rendered inspection from transactions.

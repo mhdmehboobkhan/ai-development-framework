@@ -13,3 +13,6 @@ Record the correction, rationale and scope once. Classify universal, technology,
 
 ## Output
 Return rule location, proposed or implemented guard and verification evidence.
+
+## QA depth
+Generalize recurring QA defects into scoped executable regression guards, such as stale revision rejection, tenant-scoped summaries and async edit preservation. Avoid globalizing project rules.

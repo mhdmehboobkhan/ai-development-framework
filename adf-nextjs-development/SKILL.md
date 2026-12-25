@@ -13,3 +13,6 @@ Read installed version docs for changed APIs; inspect server/client boundaries a
 
 ## Output
 Return affected routes/components and permitted type, build and browser evidence.
+
+## QA depth
+Test hydrated forms, pending saves with newer edits, stale tabs, workspace changes, cache invalidation and error recovery. Verify real browser persistence.

@@ -13,3 +13,6 @@ Define metric, workload and environment; collect baseline with authorized bounde
 
 ## Output
 Return baseline, evidence-ranked causes, proposals and measured or unverified outcomes.
+
+## QA depth
+Measure representative populated and empty states, scoped dashboards, filters and pagination. Record artifact, dataset size, cache warmth, query counts and latency; compare like-for-like with bounded workloads.

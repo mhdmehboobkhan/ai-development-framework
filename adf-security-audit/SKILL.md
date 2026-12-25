@@ -20,3 +20,6 @@ With no argument, cover all five. For changes, select relevant lenses from the a
 
 ## Report and follow-up
 Rank Critical/High/Medium/Low by impact and likelihood; distinguish confirmed, potential and unverified. Cite file/line and redacted evidence, explain impact, recommend remediation and retest. Report first; fix only after approval. Require independent verification for high-risk changes. Passing tests do not establish overall security. Use [report template](templates/audit-report.md).
+
+## QA depth
+For business-logic and attacker lenses, test role combinations, tenant/resource assignment, subscription gates, indirect disclosure via counts/search/notifications/exports, cached/signed links and job authorization. Exercise revoke/restore with old tabs and queued work; verify denied side effects and fresh recovery. Use isolated synthetic identities and bounded defensive checks.

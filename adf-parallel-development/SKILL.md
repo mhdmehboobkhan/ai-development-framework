@@ -13,3 +13,6 @@ Prefer two or three agents only when work is separable. Assign disjoint file own
 
 ## Output
 Return ownership map, dependencies, integration sequence and verification evidence.
+
+## QA depth
+Coordinate shared infrastructure, isolated DB/cache/storage/queues/mail, browser identities, migration numbering and rebuilds. Freeze stable integration checkpoints; never change another session's artifact. One coverage coordinator merges evidence without double counting. Clean only owned resources.

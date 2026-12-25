@@ -13,3 +13,6 @@ Inspect actual database engine, migration conventions and consumers. Check compa
 
 ## Output
 Return risk-ranked findings, migration plan and verification/rollback requirements.
+
+## QA depth
+Check tenant-scoped uniqueness, duplicate prevention, locks, revisions and concurrent lifecycle transitions. Verify denied/failed operations leave data unchanged and fresh writes recover. Use disposable DB for destructive checks.
