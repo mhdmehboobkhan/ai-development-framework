@@ -16,3 +16,6 @@ Return a compact handover, ideally one page, without secrets or unrelated projec
 
 ## QA depth
 Maintain concise current checkpoint and linked coverage matrix/history. Record artifact and dirty state, environment, roles/fixtures, evidence levels, partial/blocked/not-run cases, residual data and next action. Reconcile superseded entries. Keep task-specific plans/specifications/reports together in approved task directory; archive accepted packages together.
+
+## Canonical checkpoint
+Maintain one current snapshot with timestamp, local/remote/deployed revisions, dirty state, migration and test counts, coverage totals, blockers and next action. Move superseded snapshots to dated history or label them historical. Reconcile conflicting current summaries and validate links after archive moves. Verify actual remote refs when accessible; distinguish reported from observed deployment. Do not leave old counts or branch states presented as current. Preserve historical evidence unchanged.

@@ -16,3 +16,6 @@ Return acceptance verdict, defect tracker and blocked/unverified scenarios.
 
 ## QA depth
 Read ../adf-qa-testing/SKILL.md and relevant references explicitly. Derive expected outcomes independently; use real separate browser identities, negative direct requests, reload/read-back, revoke/restore with old drafts and fresh recovery. Keep source read-only; separately authorized remediation is not independent review. Arrange fresh review for high-risk fixes.
+
+## Independence labels
+Distinguish implementer self-retest, fresh-context same-agent-family review, separate reviewer/team verification and owner acceptance. Record reviewer scope, artifact and whether prior conclusions were withheld. A fresh-context review of a pre-fix diff does not independently verify later fixes; re-review high-risk changes on the final artifact. Do not claim independent acceptance if unavailable.

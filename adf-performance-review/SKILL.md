@@ -16,3 +16,6 @@ Return baseline, evidence-ranked causes, proposals and measured or unverified ou
 
 ## QA depth
 Measure representative populated and empty states, scoped dashboards, filters and pagination. Record artifact, dataset size, cache warmth, query counts and latency; compare like-for-like with bounded workloads.
+
+## Measurement integrity
+Use exclusive stable artifacts and deterministic fixtures. Separate cold-cache, warm-cache and environment overhead; report sample count, median/range and outliers. Do not select the best run to hide a regression: explain cache refills and measure repeatable cold and warm query budgets separately. For N+1 compare increasing cardinalities and query fingerprints, not only absolute thresholds. Record unmeasured paths and avoid production extrapolation from local development.

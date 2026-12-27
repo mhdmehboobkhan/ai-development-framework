@@ -18,3 +18,6 @@ Choose risk-appropriate coverage if omitted: quick for narrow low-risk changes, 
 6. Checkpoint after meaningful batches and before context limits. Resume from evidence; invalidate affected evidence after changes. Broad regression at stable checkpoints. Clean only owned resources; record residual changes.
 7. Report using [evidence](references/evidence.md) and [report template](templates/verification-report.md). Separate implementation, local QA, independent review, external verification and owner acceptance.
 Read only relevant references; full covers applicable categories, not every permutation. If tools/references unavailable, report and use authorized equivalents; never invent evidence.
+
+## Completion gate
+Track every applicable scenario to its required evidence, not merely a completed phase. A browser-discovered defect requires browser re-verification on the fixed artifact before PASS, unless an explicitly approved alternative evidence rule applies. Maintain a fix-to-retest queue and finish local gaps or report them explicitly. Read [execution](references/execution.md) for exclusive resource leases and [evidence](references/evidence.md) for closure.

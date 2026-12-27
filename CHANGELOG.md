@@ -20,3 +20,6 @@
 
 ## QA framework upgrade
 Added risk-based scenario discovery, browser transactions, multi-account testing, resumable coverage, explicit remediation authorization and evidence taxonomy. Strengthened related skills while preserving explicit invocation and safety boundaries.
+
+## QA execution and interaction feedback refinement
+Strengthen exclusive run isolation, immutable artifacts, browser defect retests, alternate actor regression, proxy trust review, measurement integrity, interaction feedback, independent evidence labels and canonical acceptance checkpoints. Add an on-demand UI interaction reference. No new skill commands or permission changes.

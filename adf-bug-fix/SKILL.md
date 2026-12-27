@@ -16,3 +16,6 @@ Return cause, fix, regression evidence and limitations.
 
 ## QA depth
 Reproduce through actual UI where available; inspect persistence and side effects. Test sibling consumers, denied cases, retry and concurrency where relevant. Add regression that fails before fix when feasible.
+
+## Regression surface
+Trace every caller and alternative entry point, including privileged/system actors, background jobs, old records, feature-off states and alternate UI consumers. For shared authorization changes test both allowed and denied paths; a fail-closed regression is still a defect. Verify the regression fails on the old artifact when safe, then passes on the fix. Reproduce the original browser defect after the fix, including interim feedback and persistence; a unit test alone does not close browser evidence.

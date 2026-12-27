@@ -16,3 +16,6 @@ Return go/no-go, blockers, manual steps, rollback and post-release checks.
 
 ## QA depth
 Read coverage matrix and independent verdict for exact artifact. Separate page review, browser transactions, API tests, simulated integrations, real external verification and owner acceptance. Require disposition of applicable security, data, concurrency, accessibility, performance, migration and rollback risks. Blocked/skipped is not passed.
+
+## Completion versus acceptance
+Report execution-phase completion, automated regression, required scenario evidence, independent review, external gates and owner acceptance separately. Reconcile the fix-to-retest queue and all partial/not-run rows against exact artifact. Do not declare release-ready because every phase ran or no FAIL rows remain. Document explicit risk acceptance, scope exclusions and unresolved blockers; no deployment authorization is implied.

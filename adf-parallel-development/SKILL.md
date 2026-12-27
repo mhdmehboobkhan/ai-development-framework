@@ -16,3 +16,6 @@ Return ownership map, dependencies, integration sequence and verification eviden
 
 ## QA depth
 Coordinate shared infrastructure, isolated DB/cache/storage/queues/mail, browser identities, migration numbering and rebuilds. Freeze stable integration checkpoints; never change another session's artifact. One coverage coordinator merges evidence without double counting. Clean only owned resources.
+
+## Isolation contract
+Before parallel execution assign each run an immutable source/build snapshot, exclusive test DB lease, distinct browser profile/context or cookie origin, cache/storage/queue/mail namespace and owner. Different ports on one hostname do not isolate cookies. Verify session and artifact markers; never bind-mount a concurrently edited tree for stable evidence. Serialize suites sharing a database, including targeted tests during full regression. If overlap or artifact drift occurs, quarantine affected evidence, stop only owned runs and rerun affected cases. Read ../adf-qa-testing/references/execution.md.

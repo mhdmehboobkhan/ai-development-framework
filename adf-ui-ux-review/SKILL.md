@@ -16,3 +16,6 @@ Return prioritized findings, viewport evidence and deviations requiring approval
 
 ## QA depth
 Inventory routes and shared consumers. Use authorized browser screenshots and real interactions at representative widths/themes; check navigation, clickable affordances, focus, validation, async saves, dialogs, long content, zoom and recovery. Reduce redundant copy without removing necessary disclosures or changing approved design. Distinguish rendered inspection from transactions.
+
+## Interaction quality
+Read [interaction feedback](references/interaction-feedback.md) for async transitions, persistent feedback, focus recovery, form errors and visual quality. Inspect the entire action timeline, not only before/after screenshots. Use actual slow or controlled responses when authorized. Review shared consumers before proposing a reusable fix; retain approved design and necessary disclosures.

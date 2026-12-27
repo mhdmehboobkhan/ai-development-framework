@@ -23,3 +23,6 @@ Rank Critical/High/Medium/Low by impact and likelihood; distinguish confirmed, p
 
 ## QA depth
 For business-logic and attacker lenses, test role combinations, tenant/resource assignment, subscription gates, indirect disclosure via counts/search/notifications/exports, cached/signed links and job authorization. Exercise revoke/restore with old tabs and queued work; verify denied side effects and fresh recovery. Use isolated synthetic identities and bounded defensive checks.
+
+## Trust boundaries and alternate actors
+For relevant deployments map edge, reverse proxies, application and direct-origin reachability; verify which hop strips/sets forwarded headers and which addresses are trusted. Check client-IP attribution and rate-limit identity with bounded local synthetic probes; do not assume wildcard trust is safe or alter live proxy settings without approval. Review alternate authorized actors (staff/system/invite flows), exact route exceptions, old records and async jobs alongside denied paths. A potential finding remains open until topology and evidence establish impact.
