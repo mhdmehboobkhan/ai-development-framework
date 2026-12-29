@@ -19,3 +19,6 @@ Maintain concise current checkpoint and linked coverage matrix/history. Record a
 
 ## Canonical checkpoint
 Maintain one current snapshot with timestamp, local/remote/deployed revisions, dirty state, migration and test counts, coverage totals, blockers and next action. Move superseded snapshots to dated history or label them historical. Reconcile conflicting current summaries and validate links after archive moves. Verify actual remote refs when accessible; distinguish reported from observed deployment. Do not leave old counts or branch states presented as current. Preserve historical evidence unchanged.
+
+## Repository and runtime reconciliation
+Respect the project's explicit repository ownership and mirroring policy. Verify roots, remote refs, dirty state and unpushed commits; do not infer deployment from a push or generic health response. Label historical revisions and counts, distinguish docs-only from code changes, and record the exact artifact for each test suite. Record skill activation versus manual fallback honestly.

@@ -19,3 +19,6 @@ Coordinate shared infrastructure, isolated DB/cache/storage/queues/mail, browser
 
 ## Isolation contract
 Before parallel execution assign each run an immutable source/build snapshot, exclusive test DB lease, distinct browser profile/context or cookie origin, cache/storage/queue/mail namespace and owner. Different ports on one hostname do not isolate cookies. Verify session and artifact markers; never bind-mount a concurrently edited tree for stable evidence. Serialize suites sharing a database, including targeted tests during full regression. If overlap or artifact drift occurs, quarantine affected evidence, stop only owned runs and rerun affected cases. Read ../adf-qa-testing/references/execution.md.
+
+## Coordinator freeze
+The coordinator is subject to the same immutable-artifact rule as other agents. During full regression prohibit source edits to the tested snapshot, including generated contracts and shared bind mounts; use separate worktrees for fixes. If source changes mid-run, invalidate affected results and record why. Confirm exclusive leases before each suite.

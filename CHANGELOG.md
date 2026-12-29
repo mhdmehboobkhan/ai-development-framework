@@ -23,3 +23,6 @@ Added risk-based scenario discovery, browser transactions, multi-account testing
 
 ## QA execution and interaction feedback refinement
 Strengthen exclusive run isolation, immutable artifacts, browser defect retests, alternate actor regression, proxy trust review, measurement integrity, interaction feedback, independent evidence labels and canonical acceptance checkpoints. Add an on-demand UI interaction reference. No new skill commands or permission changes.
+
+## Session concurrency and runtime verification refinement
+Add concurrent-request and Laravel session references; strengthen atomic security state, shared-state root-cause analysis, coordinator freezes, bounded lists, cross-context UX, runtime identity and repository reconciliation. Preserve explicit invocation and approval boundaries.

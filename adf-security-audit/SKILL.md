@@ -26,3 +26,6 @@ For business-logic and attacker lenses, test role combinations, tenant/resource 
 
 ## Trust boundaries and alternate actors
 For relevant deployments map edge, reverse proxies, application and direct-origin reachability; verify which hop strips/sets forwarded headers and which addresses are trusted. Check client-IP attribution and rate-limit identity with bounded local synthetic probes; do not assume wildcard trust is safe or alter live proxy settings without approval. Review alternate authorized actors (staff/system/invite flows), exact route exceptions, old records and async jobs alongside denied paths. A potential finding remains open until topology and evidence establish impact.
+
+## Session integrity
+Map session readers/writers, middleware, background polls, authentication counters, challenge consumption, regeneration and revocation. Check whether stale whole-payload writes undo newer state or security decisions. Verify atomic limits and one-time transitions under concurrent requests, including shared cache across workers. Separate confirmed bypass, fail-closed disruption and potential data loss. Read ../adf-qa-testing/references/concurrent-requests.md; for Laravel consult ../adf-laravel-development/references/session-concurrency.md.

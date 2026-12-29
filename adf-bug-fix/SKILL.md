@@ -19,3 +19,6 @@ Reproduce through actual UI where available; inspect persistence and side effect
 
 ## Regression surface
 Trace every caller and alternative entry point, including privileged/system actors, background jobs, old records, feature-off states and alternate UI consumers. For shared authorization changes test both allowed and denied paths; a fail-closed regression is still a defect. Verify the regression fails on the old artifact when safe, then passes on the fix. Reproduce the original browser defect after the fix, including interim feedback and persistence; a unit test alone does not close browser evidence.
+
+## Shared-state root causes
+For races map all readers/writers and the persistence boundary, including apparently read-only requests, middleware, polls and other tabs. A client-side sequencing fix does not prove server-side safety. Check adjacent cache consumers, query validation, and public/private projections after invalidation changes. Prefer atomic domain transitions and bounded fixes; require architecture approval for broad locking or storage changes. Retest actual overlap and unchanged consumers.

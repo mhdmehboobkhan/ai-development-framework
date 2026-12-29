@@ -21,3 +21,6 @@ Read only relevant references; full covers applicable categories, not every perm
 
 ## Completion gate
 Track every applicable scenario to its required evidence, not merely a completed phase. A browser-discovered defect requires browser re-verification on the fixed artifact before PASS, unless an explicitly approved alternative evidence rule applies. Maintain a fix-to-retest queue and finish local gaps or report them explicitly. Read [execution](references/execution.md) for exclusive resource leases and [evidence](references/evidence.md) for closure.
+
+## Concurrent requests and final artifact
+For shared-state risks read [concurrent requests](references/concurrent-requests.md). Exercise actual overlapping requests with controlled ordering, not just sequential stale tabs. Record simulated interleavings separately from actual parallel evidence. Run full gates on a frozen final artifact; reuse an unchanged component's prior suite only with documented dependency/diff proof and explicit evidence scope.

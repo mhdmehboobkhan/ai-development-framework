@@ -1,0 +1,8 @@
+# Concurrent request verification
+Use authorized isolated synthetic fixtures and a frozen artifact. Map shared keys, readers, writers, middleware, cache and persistence boundaries. Define invariants before testing: no stale authorization, lost committed state, duplicate charge, repeated one-time action, weakened attempt cap or resurrected revoked session.
+## Evidence
+Use separate sessions for separate actors; use the same session intentionally for competing requests from one actor. Coordinate actual overlap with barriers or controlled delays in test-only infrastructure, verify both orderings and inspect persisted state after both complete. Include background reads/polls, retries, stale tabs, multiple workers and different sessions. Test lock timeout, failure/recovery and unrelated requests. A restored snapshot or sequential simulation is useful regression evidence but is not proof of actual concurrent execution. Do not add production test hooks or run abuse probes against live systems without authorization.
+## Security and financial state
+Verify atomic attempt reservation, one-time challenge consumption, expiry, replay and revocation; test stale session writes after regeneration/logout. Verify idempotency and revision checks for concurrent purchases and privileged entry points, with no duplicate side effects. Check authorization independently of client headers and cached state. Use local adapters only.
+## Closure
+Record actual ordering, worker/store configuration, responses, final state and side effects. Distinguish confirmed defects from inferred risks. Retest original race and sibling paths; do not claim a UI sequencing fix solves server-side concurrency. Escalate architecture changes for approval.

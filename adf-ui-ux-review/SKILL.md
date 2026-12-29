@@ -19,3 +19,6 @@ Inventory routes and shared consumers. Use authorized browser screenshots and re
 
 ## Interaction quality
 Read [interaction feedback](references/interaction-feedback.md) for async transitions, persistent feedback, focus recovery, form errors and visual quality. Inspect the entire action timeline, not only before/after screenshots. Use actual slow or controlled responses when authorized. Review shared consumers before proposing a reusable fix; retain approved design and necessary disclosures.
+
+## Cross-context interactions
+Verify notification deep links from other authorized contexts, context switch completion before dependent requests, and safe behavior when access is revoked. Check immediate refusal feedback, preserved drafts, focus and history after asynchronous state changes. Test overlapping polling and navigation; UI sequencing is not a substitute for server-side authorization or concurrency integrity.

@@ -16,3 +16,6 @@ Return implementation or review evidence and framework-specific caveats.
 
 ## QA depth
 Test policy/service authorization on summaries, jobs and exports; transactional revision checks, after-commit events, queue retries and denied side effects.
+
+## Session concurrency
+For stateful authentication or session changes read [session concurrency](references/session-concurrency.md). Inspect installed framework behavior and effective runtime configuration. Storage driver changes alone do not guarantee locking. Protect security-critical counters and transitions atomically; preserve existing authorization and session lifecycle. Obtain approval before changing session architecture.

@@ -19,3 +19,6 @@ Measure representative populated and empty states, scoped dashboards, filters an
 
 ## Measurement integrity
 Use exclusive stable artifacts and deterministic fixtures. Separate cold-cache, warm-cache and environment overhead; report sample count, median/range and outliers. Do not select the best run to hide a regression: explain cache refills and measure repeatable cold and warm query budgets separately. For N+1 compare increasing cardinalities and query fingerprints, not only absolute thresholds. Record unmeasured paths and avoid production extrapolation from local development.
+
+## Bounded lists
+For potentially large lists verify server-side pagination, stable ordering, filters and scope before pagination, totals where required, and bounded query counts at increasing cardinalities. Batching alone does not bound payload size. Test page boundaries, empty pages, concurrent changes and representative UI consumers. Measure lock contention and unrelated-request latency when introducing synchronization.
